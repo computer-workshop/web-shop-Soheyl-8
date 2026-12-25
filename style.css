@@ -80,22 +80,30 @@
   color: black;
     transition: 0.3s;
 }
-.product ,#filter{
-  width: auto;
-  height: 170px;
-  background:#B0B1D4;
-  border:5px solid black;
-  border-radius:15px;
-  padding:15px 10px;
-  margin:10px;
+#filter {
+  background: #B0B1D4;
+    border: 5px solid black;
+    border-radius: 15px;
+}
+.product {
+  width: 100%;
+  height: auto;
+  min-height: 230px;
+  box-sizing: border-box;
+  background: #B0B1D4;
+  border: 5px solid black;
+  border-radius: 15px;
+  padding: 10px;
+  margin: 10px 0;
   text-align: center;
   direction: rtl;
   display: flex;
   flex-direction: row;
-  align-items: center;
+  align-items: stretch;
+  gap: 8px;
 }
 #filter button{
-    width: 200px;
+  min-width: 0;
   border:2px solid black;
   border-radius:15px;
   padding:10px 10px;
@@ -108,19 +116,38 @@
     color: white;
 }
 .product img {
+  width: 58%;
   height: 200px;
-  width: 200px;
-  position: relative;
-  left: 13px;
-  border: 2px solid black;
+  min-width: 0;
+  object-fit: contain;
   border-radius: 15px;
+  overflow: hidden;
 }
-.product a{
-  text-decoration: none;
-  background: #6C63FF;
-  border: 2px solid black;
-  border-radius: 15px;
-  color: black;
+.product #about {
+    flex: 1;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    overflow-wrap: anywhere;
+}
+
+.product h4 {
+    margin: 8px 0 15px;
+    overflow-wrap: anywhere;
+}
+
+.product a {
+    display: inline-block;
+    padding: 3px;
+    text-decoration: none;
+    background: #6C63FF;
+    border: 2px solid black;
+    border-radius: 15px;
+    color: black;
 }
 .product a:hover{
   background-color: #7B9ACC;
@@ -163,8 +190,24 @@
   "box10";
   }
   #boom {
-    grid-template-columns: 1fr;
+  grid-template-columns: 1fr;
   }
+  .product {
+  width: 100%;
+  min-height: 230px;
+  height: auto;
+}
+.product img {
+  width: 58%;
+  height: 200px;
+}
+.product #about {
+  flex: 1;
+  min-width: 0;
+}
+#list {
+  grid-template-columns: minmax(0, 1fr);
+}
 }
 .option button{
   display: block;
