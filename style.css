@@ -10,6 +10,7 @@
   background-attachment:fixed;
 }
 #boom h1,#boom p{
+  height: auto;
   text-align:center;
   background-color: #16E2F5;
   border: 2PX solid black;
@@ -321,7 +322,7 @@
 .buy {
   margin: 0 auto;
   font-size: x-large;
-  width: 200px;
+  width: auto;
 }
 #cost {
 height: auto;
