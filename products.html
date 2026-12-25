@@ -110,41 +110,102 @@
     <button id="art">طراحی</button>
     <button id="other">لوازم</button>
     <script>
-      document.getElementById("none").addEventListener("click", ()=> {one.style.display="flex";two.style.display="flex";three.style.display="flex";four.style.display="flex";five.style.display="flex";six.style.display="flex";seven.style.display="flex";eight.style.display="flex";nine.style.display="flex";ten.style.display="flex";
-      list.style.gridTemplateAreas= `
-      "box1 box2"
-      "box3 box4"
-      "box5 box6"
-      "box7 box8"
-      "box9 box10"
-      `;
-       })
-      document.getElementById("gene").addEventListener("click", ()=> {one.style.display="flex";two.style.display="none";three.style.display="none";four.style.display="none";five.style.display="flex";six.style.display="none";seven.style.display="none";eight.style.display="flex";nine.style.display="none";ten.style.display="none";
-      list.style.gridTemplateAreas= `
-      "box1"
-      "box5"
-      "box8"
-      `;
-       })
-      document.getElementById("eng").addEventListener("click", ()=> {one.style.display="none";two.style.display="flex";three.style.display="flex";four.style.display="flex";five.style.display="none";six.style.display="none";seven.style.display="none";eight.style.display="none";nine.style.display="none";ten.style.display="none";
-      list.style.gridTemplateAreas= `
-      "box2"
-      "box3"
-      "box4"
-      `;
-       })
-      document.getElementById("art").addEventListener("click", ()=> {one.style.display="none";two.style.display="none";three.style.display="none";four.style.display="none";five.style.display="none";six.style.display="flex";seven.style.display="flex";eight.style.display="none";nine.style.display="none";ten.style.display="none"; 
-      list.style.gridTemplateAreas= `
-      "box6"
-      "box7"
-      `;
-      })
-      document.getElementById("other").addEventListener("click", ()=> {one.style.display="none";two.style.display="none";three.style.display="none";four.style.display="none";five.style.display="none";six.style.display="none";seven.style.display="none";eight.style.display="none";nine.style.display="flex";ten.style.display="flex";
-      list.style.gridTemplateAreas= `
-      "box9"
-      "box10"
-      `;
-       })
+let media = window.matchMedia("(max-width: 600px)");
+
+function setAreas(mobile, desktop) {
+    list.style.gridTemplateAreas = media.matches ? mobile : desktop;
+}
+
+document.getElementById("none").addEventListener("click", () => {
+    one.style.display="flex"; two.style.display="flex";
+    three.style.display="flex"; four.style.display="flex";
+    five.style.display="flex"; six.style.display="flex";
+    seven.style.display="flex"; eight.style.display="flex";
+    nine.style.display="flex"; ten.style.display="flex";
+
+    setAreas(`
+    "box1"
+    "box2"
+    "box3"
+    "box4"
+    "box5"
+    "box6"
+    "box7"
+    "box8"
+    "box9"
+    "box10"
+    `, `
+    "box1 box2"
+    "box3 box4"
+    "box5 box6"
+    "box7 box8"
+    "box9 box10"
+    `);
+});
+
+document.getElementById("gene").addEventListener("click", () => {
+    one.style.display="flex"; two.style.display="none";
+    three.style.display="none"; four.style.display="none";
+    five.style.display="flex"; six.style.display="none";
+    seven.style.display="none"; eight.style.display="flex";
+    nine.style.display="none"; ten.style.display="none";
+
+    setAreas(`
+    "box1"
+    "box5"
+    "box8"
+    `, `
+    "box1 box5"
+    "box8 box8"
+    `);
+});
+
+document.getElementById("eng").addEventListener("click", () => {
+    one.style.display="none"; two.style.display="flex";
+    three.style.display="flex"; four.style.display="flex";
+    five.style.display="none"; six.style.display="none";
+    seven.style.display="none"; eight.style.display="none";
+    nine.style.display="none"; ten.style.display="none";
+
+    setAreas(`
+    "box2"
+    "box3"
+    "box4"
+    `, `
+    "box2 box3"
+    "box4 box4"
+    `);
+});
+
+document.getElementById("art").addEventListener("click", () => {
+    one.style.display="none"; two.style.display="none";
+    three.style.display="none"; four.style.display="none";
+    five.style.display="none"; six.style.display="flex";
+    seven.style.display="flex"; eight.style.display="none";
+    nine.style.display="none"; ten.style.display="none";
+
+    setAreas(`
+    "box6"
+    "box7"
+    `, `
+    "box6 box7"
+    `);
+});
+
+document.getElementById("other").addEventListener("click", () => {
+    one.style.display="none"; two.style.display="none";
+    three.style.display="none"; four.style.display="none";
+    five.style.display="none"; six.style.display="none";
+    seven.style.display="none"; eight.style.display="none";
+    nine.style.display="flex"; ten.style.display="flex";
+
+    setAreas(`
+    "box9"
+    "box10"
+    `, `
+    "box9 box10"
+    `);
+});
     </script>
   </div>
   <div id="list">
