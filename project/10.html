@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fa">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Case</title>
+  <link rel="icon" href="img/S.png"/>
+</head>
+
+<body>
+  <div class="plane">
+    <button id="back">برگشت</button>
+    <h3>کیف لپ تاپ کد 2020 مناسب برای لپ تاپ 15.6 اینچی</h3>
+    <div id="m">
+    <img src="img/kif.png" id="matn" style="grid-area: s1;">
+    <p id="matn" style="grid-area: s2;">توضیحات:<br>
+     کیف لپ تاپ کد 2020 با جنس پارچه پشت مواد وارداتی است وابعاد این کیف 43x31x10 سانتی متر و وزن 500 گرم می باشد. دارای فضای اختصاصی برای لپ تاپ های 15.6 اینچ و جیب مجزا برای تبلت است. دارای بند بلند رودوشی با نوار ضخامت زیاد که استفاده هم به صورت دوشی و هم به صورت دستی میسر میباشد.
+    </p>
+    <h3 id="cost">قیمت : 
+۶۸۵,۰۰۰ تومان</h3>
+    </div>
+    <button id="buy10" class="buy" onclick="addToCart(10)">افزودن به سبد خرید</button>
+  </div>
+<script>
+const backbtn=document.getElementById("back");
+backbtn.addEventListener("click",()=> {
+  window.location.href="products.html";
+})
+</script>
+<script src="script.js"></script>
+</body>
+</html>

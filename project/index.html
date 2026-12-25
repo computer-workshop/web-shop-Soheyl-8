@@ -1,0 +1,56 @@
+<!-- 
+Online HTML, CSS and JavaScript editor to run code online.
+-->
+<!DOCTYPE html>
+<html lang="fa">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Soheyl Shop</title>
+  <link rel="icon" href="img/S.png"/>
+</head>
+
+<body>
+  <div id="boom" style="grid-area: box1" class="salam">
+  <h1>
+    سلام دوست عزیز!
+  </h1>
+  <p>
+    به سایت یه دانشجو خوش آمدی. اینجا قراره یه سفری توی محصولات رو داشته باشی!
+  </p>
+  <p>اما چه محصولاتی؟؟
+    اسمت رو وارد کن تا ببینی!
+    </p>
+  <div id="welcome" class="input">
+  <input type="text" placeholder="اسمت D:" id="user">
+  <button type="button" id="btn">ثبت</button>
+    <p id="nam">اسمت: </p>
+    <p id="result"></p>
+    </div>
+  </div>
+  <script>
+    const button = document.getElementById("btn");
+const name=document.getElementById("user");
+const result=document.getElementById("result");
+user.addEventListener("input",well)
+user.addEventListener("keyup",well)
+function well()
+{
+  result.innerHTML=name.value;
+}
+button.addEventListener("click",pro);
+function pro()
+{
+  if(name.value.trim().length!=0){
+    localStorage.setItem("username",name.value);
+    window.location.href="products.html";
+  }
+  else
+    alert("باید یک اسم انتخاب کنی");
+}
+  </script>
+</body>
+
+</html>

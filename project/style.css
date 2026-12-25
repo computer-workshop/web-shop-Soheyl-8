@@ -1,0 +1,399 @@
+ body {
+  margin: 20px;
+  direction:rtl;
+  background:#90D5FF;
+  background-image: 
+  url("img/Island.png");
+  background-size:100% auto;
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-attachment:fixed;
+}
+#boom h1,#boom p{
+  text-align:center;
+  background-color: #16E2F5;
+  border: 2PX solid black;
+  border-radius: 15px;
+  margin: 0px auto;
+}
+.salam {
+  display: grid;
+  grid-template-rows: 40px;
+  gap: 10px;
+  grid-template-areas: 
+  "box1"
+  "box2";
+}
+#welcome {
+  text-align:center;
+  background:#243A73;
+  border:2px solid black;
+  border-radius:15px;
+  }
+#user {
+  background:#16E2F5;
+  padding:5px;
+  border-radius:15px;
+  }
+#btn , #ham{
+  width: 100px;
+  border:2px solid black;
+  border-radius:15px;
+  padding:10px 10px;
+  background:#6C63FF;
+  transition: 0.3s;
+}
+#success button{
+  width: 200px;
+  border:2px solid black;
+  border-radius:15px;
+  padding:10px 10px;
+  background:#6C63FF;
+  transition: 0.3s;
+}
+#success button:hover{
+  background:#7B9ACC;
+  color:white;
+}
+#ham {
+  font-size: xx-large;
+}
+#btn:hover , #ham:hover{
+  background:#7B9ACC;
+  color:white;
+}
+#result , #nam{
+  background:white;
+  border:1px solid black;
+}
+#search {
+  width: 400px;
+  height: 20px;
+  border:2px solid black;
+  border-radius:15px;
+  padding:4px 10px;
+  background:gray;
+  transition: 0.3s;
+}
+#search:hover {
+  background:lightblue;
+  color: black;
+    transition: 0.3s;
+}
+.product ,#filter{
+  width: auto;
+  height: 170px;
+  background:#B0B1D4;
+  border:5px solid black;
+  border-radius:15px;
+  padding:15px 10px;
+  margin:10px;
+  text-align: center;
+  direction: rtl;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+#filter button{
+    width: 200px;
+  border:2px solid black;
+  border-radius:15px;
+  padding:10px 10px;
+  background:#6C63FF;
+  transition: 0.3s;
+}
+#filter button:hover{
+    background-color: #7B9ACC;
+    transition: 0.3s;
+    color: white;
+}
+.product img {
+  height: 200px;
+  width: 200px;
+  position: relative;
+  left: 13px;
+  border: 2px solid black;
+  border-radius: 15px;
+}
+.product a{
+  text-decoration: none;
+  background: #6C63FF;
+  border: 2px solid black;
+  border-radius: 15px;
+  color: black;
+}
+.product a:hover{
+  background-color: #7B9ACC;
+    transition: 0.3s;
+}
+#boom {
+  display: grid;
+}
+#list {
+  display: grid;
+  gap: 10px;
+  grid-template-areas: 
+  "box1 box2"
+  "box3 box4"
+  "box5 box6"
+  "box7 box8"
+  "box9 box10";
+}
+#hamenu {
+  display: grid;
+  width: 100px;
+}
+@media (max-width: 1000px) {
+  #search{
+    width: auto;
+  }
+  #list {
+  row-gap: 20px;
+  grid-template-columns:1fr;
+  grid-template-areas: 
+  "box1"
+  "box2"
+  "box3" 
+  "box4"
+  "box5"
+  "box6"
+  "box7" 
+  "box8"
+  "box9" 
+  "box10";
+  }
+  #boom {
+    grid-template-columns: 1fr;
+  }
+}
+.option button{
+  display: block;
+  background: #6C63FF;
+  color: black;
+  padding: 10px 15px;
+  border: 1px solid black;
+  border-radius: 15px;
+  height: 50px;
+  width: 100px;
+}
+.option button:hover {
+  background-color: #7B9ACC;
+  cursor: pointer;
+}
+.option {
+  display: none;
+  padding: none;
+  position: relative;
+  background: #6C63FF;
+  box-shadow: 2px 2px 5px black;
+  border: 1px solid black;
+  border-radius: 15px;
+  transition: all 0.5s ease-in-out;
+  opacity: 0;
+  transform: -100vh;
+  cursor: pointer;
+}
+#elemlist {
+  border: 1px solid black;
+  width: auto;
+  border-radius: 15px;
+  background: gray;
+}
+#elemlist a{
+  background:gray;
+  display: block;
+  font-size: medium;
+  border-radius: 15px;
+  text-decoration: none;
+  cursor: pointer;
+  color: black;
+}
+#elemlist a:hover {
+  background: #90D5FF;
+}
+#khosh {
+  background: #16E2F5;
+  border: 1px solid black;
+  border-radius: 15px;
+  width: auto;
+}
+.plane{
+  background:#B0B1D4;
+  border:5px solid black;
+  border-radius:15px;
+  padding:15px 10px;
+  margin:0 auto;
+  text-align: right;
+  direction: rtl;
+  min-width: 300px;
+}
+.plane img {
+  place-items: center;
+  border: 3px solid black;
+  border-radius: 15px;
+  margin: 0 auto;
+  width: 300px;
+  height: 300px;
+  object-fit: contain;
+}
+.plane .buy{
+  display: flex;
+  text-align: center;
+}
+#back {
+  background: #6C63FF;
+  color: black;
+  padding: 10px 15px;
+  border: 3px solid black;
+  border-radius: 15px;
+  height: 50px;
+  width: 200px;
+}
+#back:hover {
+  background-color: #7B9ACC;
+  cursor: pointer;
+}
+.plane button {
+  background: #6C63FF;
+  color: black;
+  padding: 10px 15px;
+  border: 3px solid black;
+  border-radius: 15px;
+  height: 50px;
+  width: 200px;
+}
+.plane button:hover {
+  background:#7B9ACC;
+  color:white;
+  transition: 0.3s;
+}
+.plane p , #cost{
+  background-color: #79e2d4;
+  border: 2PX solid black;
+  border-radius: 15px;
+  font-size: xx-large;
+  min-width: 300px;
+  margin: 0 auto;
+}
+.buy {
+  margin: 0 auto;
+  font-size: x-large;
+  width: 200px;
+}
+#cost {
+height: auto;
+margin:0 auto;
+
+}
+button {
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+#matn , #matn p {
+  margin: 0 auto;
+  text-align: center;
+}
+
+#cost {
+  display: grid;
+  text-align: center;
+  margin: 0px auto;
+}
+.buy{
+  text-align: center;
+}
+nav {
+  display: flex;
+  flex-direction: row;
+  z-index: 1000;
+  background: #79e2d4;
+  border: 2px solid black;
+}
+.cart-product ,.cart-order {
+  width: auto;
+  background:#B0B1D4;
+  border:5px solid black;
+  border-radius:15px;
+  padding:15px 10px;
+  margin:10px;
+  text-align: center;
+  direction: rtl;
+  flex-direction: row;
+  align-items: center;
+}
+.cart-product p , .cart-order p{
+  background: #90D5FF;
+  border:3px solid black;
+  border-radius: 15px;
+}
+.cart-product h3 {
+  background: #7B9ACC;
+    border:3px solid black;
+  border-radius: 15px;
+}
+.cart-product button , #cont ,form button,#barg{
+  background: #6C63FF;
+  color: black;
+  padding: 10px 15px;
+  border: 1px solid black;
+  border-radius: 15px;
+  height: 50px;
+  width: 100px;
+}
+.cart-product button:hover , #cont:hover ,form button:hover , #barg:hover{
+    background-color: #7B9ACC;
+  cursor: pointer;
+}
+#kols , #majmo{
+  margin: 20px auto;
+    background: #7B9ACC;
+    border:3px solid black;
+  border-radius: 15px;
+}
+form {
+   margin:10px auto;
+  width: auto;
+  background:#B0B1D4;
+  border:5px solid black;
+  border-radius:15px;
+  padding:15px 10px;
+ 
+  text-align: center;
+  direction: rtl;
+  flex-direction: row;
+  align-items: center;
+}
+form label{
+  background: #90D5FF;
+  border:3px solid black;
+  border-radius: 15px;
+  max-width: 300px;
+  margin: 10px auto;
+  display: block;
+}
+form input{
+  background: #9596c9;
+}
+#success {
+  width: auto;
+  height: auto;
+  background:#B0B1D4;
+  border:5px solid black;
+  border-radius:15px;
+  padding:15px 10px;
+  margin:10px;
+  text-align: center;
+  direction: rtl;
+  display: block;
+  align-items: center;
+}
+#success img {
+  height: 300px;
+}
+#about {
+  display: block;
+  margin: 0 auto;
+}
+#about a{
+  font-size: x-large;
+}

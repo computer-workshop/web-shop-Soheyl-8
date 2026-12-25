@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fa">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>فرم ثبت</title>
+  <link rel="icon" href="img/S.png"/>
+</head>
+
+<body>
+  <button id="barg">بازگشت</button>
+  <form id="myForm">
+    <label>نام و نام خانوادگی:</label>
+    <input id="esm" type="text" required>
+    <label>شماره ی تماس:</label>
+    <input id="shomare" type="text" required>
+    <label>تاریخ تولد :</label>
+    <input placeholder="YYYY/MM/DD" id="birth" type="date" required>
+    <label>ادرس:</label>
+    <input id="address" type="text" required><br>
+    <p id="majmo">majmoo</p>
+    <button type="submit">ثبت</button>
+  </form>
+      
+<script>        
+let total = localStorage.getItem("majmoo");
+document.getElementById("majmo").innerHTML =
+`مجموع کل: ${total.toLocaleString()} تومان`;
+const barg=document.getElementById("barg");
+barg.addEventListener("click",()=>{window.location.href="products.html"});
+</script>
+<script src="script.js"></script>
+</body>
+</html>

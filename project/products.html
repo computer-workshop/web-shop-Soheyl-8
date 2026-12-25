@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fa">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>محصولات</title>
+  <link rel="icon" href="img/S.png"/>
+</head>
+<body id="body2">
+  <nav style="grid-area: N">
+  <div id="hamenu">
+  <button id="ham">≡
+  </button>
+  <div class="option">
+    <button id="option1">▶︎/❚❚</button>
+    <button id="option2" >سبد خرید</button>
+    <button id="option3">سفارش ها</button>
+  </div>
+  <audio id="music" loop>
+    <source src="audio1.m4a">
+  </audio>
+  <script>
+    const music=document.getElementById("music");
+    const mbtn=document.getElementById("option1");
+    let playing=false;
+    mbtn.addEventListener("click",() => {
+      if(playing)
+      {
+        music.pause();
+        playing=false;
+      }
+      else{
+        music.play();
+        playing=true;
+      }
+    })
+  </script>
+  </div>
+  <script>
+    const ham=document.getElementById("ham");
+    const opti=document.querySelector(".option");
+    const cartbtn=document.getElementById("option2");
+    const orderbtn=document.getElementById("option3");
+    cartbtn.addEventListener("click",() => {window.location.href="cart.html";})
+    orderbtn.addEventListener("click",() => {window.location.href="order.html";})
+    let baz=false;
+    ham.addEventListener("click",()=> {
+      if(!baz){
+      bazkon();
+      baz=true;
+      }
+      else {
+        beband();
+        baz=false;
+      }
+    })
+    function bazkon() { 
+    opti.style.opacity="1";
+    opti.style.transform="translateY(0vh)";
+    opti.style.display="block";
+    }
+    function beband() {
+    opti.style.opacity="0";
+    opti.style.transform="translateY(0vh)";
+    opti.style.display="none";
+    }
+  </script>
+  </nav>
+  <div id="khosh" style="grid-area: mogh;">
+  <h1 id="welcome2"></h1>
+  <p>به فروشگاه لپتاب خوش آمدی!</p>
+  </div>
+  <input id="search" placeholder="جست و جو" style="grid-area: sbox;">
+  <div id="elemlist" style="grid-area: lbox;">
+  <a href="1.html">ASUS Vivobook 16 R1605ZA</a>
+  <a href="5.html">ASUS Vivobook 15 X1504VA</a>
+  <a href="2.html">Lenovo IdeaPad Slim 3i</a>
+  <a href="3.html">HP OmniBook 5</a>
+  <a href="4.html">Acer Nitro V 15</a>
+  <a href="6.html">MacBook Pro MGEA4</a>
+  <a href="7.html">MacBook Air MDVF4 2026</a>
+  <a href="8.html">Dell XPS 13 / 16</a>
+  <a href="9.html">هدفون بلوتوثی مدل P9</a>
+  <a href="10.html">کیف لپ تاپ کد 2020 مناسب برای لپ تاپ 15.6 اینچی</a>
+  </div>
+  <script>
+    const sinput=document.getElementById("search");
+    const item=document.querySelectorAll("#elemlist a");
+    const eleml=document.getElementById("elemlist");
+    sinput.addEventListener("input",function() {
+      const filter=sinput.value.toLowerCase();
+      item.forEach(function(item) {
+        const text=item.innerHTML.toLowerCase();
+        if(text.includes(filter)) {
+          item.style.display = '';
+        }
+        else {
+          item.style.display="none";
+        }        
+      });
+    })
+  </script>
+  <div id="filter">
+    <h2>دسته بندی:</h2>
+    <button id="none">پاک کردن</button>
+    <button id="gene">عمومی</button>
+    <button id="eng">مهندسی</button>
+    <button id="art">طراحی</button>
+    <button id="other">لوازم</button>
+    <script>
+      document.getElementById("none").addEventListener("click", ()=> {one.style.display="flex";two.style.display="flex";three.style.display="flex";four.style.display="flex";five.style.display="flex";six.style.display="flex";seven.style.display="flex";eight.style.display="flex";nine.style.display="flex";ten.style.display="flex"; })
+      document.getElementById("gene").addEventListener("click", ()=> {one.style.display="flex";two.style.display="none";three.style.display="none";four.style.display="none";five.style.display="flex";six.style.display="none";seven.style.display="none";eight.style.display="flex";nine.style.display="none";ten.style.display="none"; })
+      document.getElementById("eng").addEventListener("click", ()=> {one.style.display="none";two.style.display="flex";three.style.display="flex";four.style.display="flex";five.style.display="none";six.style.display="none";seven.style.display="none";eight.style.display="none";nine.style.display="none";ten.style.display="none"; })
+      document.getElementById("art").addEventListener("click", ()=> {one.style.display="none";two.style.display="none";three.style.display="none";four.style.display="none";five.style.display="none";six.style.display="flex";seven.style.display="flex";eight.style.display="none";nine.style.display="none";ten.style.display="none"; })
+      document.getElementById("other").addEventListener("click", ()=> {one.style.display="none";two.style.display="none";three.style.display="none";four.style.display="none";five.style.display="none";six.style.display="none";seven.style.display="none";eight.style.display="none";nine.style.display="flex";ten.style.display="flex"; })
+    </script>
+  </div>
+  <div id="list">
+  <div class="product" style="grid-area: box1" id="one">
+    <img src="img/11.jpeg">
+    <div id="about">
+    <h4>ASUS Vivobook 16 R1605ZA</h4>
+    <a href="1.html">توضیحات بیشتر</a>
+    </div>
+  </div>
+    <div class="product" style="grid-area: box2" id="two">
+    <img src="img/lenovo.png">
+    <div id="about">
+    <h4>Lenovo IdeaPad Slim 3i (15IRH10 — نسخه Core i7-13620H و i5-13420H)</h4>
+    <a href="2.html">توضیحات بیشتر</a>
+    </div>
+    </div>
+    <div class="product" style="grid-area: box3" id="three">
+    <img src="img/HPOmniBook.png">
+    <div id="about">
+    <h4>HP OmniBook 5 (نسخه Intel Wildcat | نسخه AMD Ryzen AI 7)</h4>
+    <a href="3.html">توضیحات بیشتر</a>
+    </div>
+    </div>
+    <div class="product" style="grid-area: box4" id="four">
+    <img src="img/acer.png">
+    <div id="about">
+    <h4>Acer Nitro V 15 (نسخه RTX 3050 6GB — ANV15)</h4>
+    <a href="4.html">توضیحات بیشتر</a>
+    </div>
+    </div>
+    <div class="product" style="grid-area: box5" id="five">
+    <img src="img/ASUS Vivobook 15 X1504VA.png">
+    <div id="about">
+    <h4>ASUS Vivobook 15 X1504VA</h4>
+    <a href="5.html">توضیحات بیشتر</a>
+    </div>
+    </div>
+    <div class="product" style="grid-area: box6" id="six">
+    <img src="img/mac.png" id="MAC">
+    <div id="about">
+    <h4>MacBook Pro MGEA4</h4>
+    <a href="6.html">توضیحات بیشتر</a>
+    </div>
+    </div>
+    <div class="product" style="grid-area: box7" id="seven">
+    <img src="img/air.png">
+    <div id="about">
+    <h4>MacBook Air MDVF4 2026</h4>
+    <a href="7.html">توضیحات بیشتر</a>
+    </div>
+    </div>
+    <div class="product" style="grid-area: box8" id="eight">
+    <img src="img/dell.png">
+    <div id="about">
+    <h4>Dell XPS 13 / 16</h4>
+    <a href="8.html">توضیحات بیشتر</a>
+    </div>
+    </div>
+    <div class="product" style="grid-area: box9" id="nine">
+   <img src="img/head.png">
+   <div id="about">
+    <h4>هدفون بلوتوثی مدل P9</h4>
+    <a href="9.html">توضیحات بیشتر</a>
+    </div>
+    </div>
+    <div class="product" style="grid-area: box10" id="ten">
+    <img src="img/kif.png">
+    <div id="about">
+    <h4>کیف لپ تاپ کد 2020 مناسب برای لپ تاپ 15.6 اینچی</h4>
+    <a href="10.html">توضیحات بیشتر</a>
+    </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fa">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Dell</title>
+  <link rel="icon" href="img/S.png"/>
+</head>
+
+<body>
+    <div class="plane">
+    <button id="back">برگشت</button>
+    <h3>Dell XPS 13 / 16</h3>
+    <div id="m">
+    <img src="img/11.jpeg" id="matn" style="grid-area: s1;">
+    <p id="matn" style="grid-area: s2;">توضیحات:<br>
+      سازنده پردازنده گرافیکی:<br>
+
+Intel<br>
+
+ظرفیت حافظه رم (RAM):<br>
+
+16 گیگابایت<br>
+
+ظرفیت حافظه داخلی:<br>
+
+512 گیگابایت<br>
+
+دقت صفحه نمایش:<br>
+
+WUXGA | 1920x1200<br>
+
+کاربری:<br>
+
+کاربری مالتی‌مدیا، عمومی<br>
+
+قابلیت‌های دستگاه:<br>
+
+صفحه نمایش مات، وبکم <br>
+    </p>
+    <h3 id="cost">قیمت : ۲۱۰٬۰۰۰٬۰۰۰ تومان</h3>
+    </div>
+    <button id="buy8" class="buy" onclick="addToCart(8)">افزودن به سبد خرید</button>
+  </div>
+<script>
+const backbtn=document.getElementById("back");
+backbtn.addEventListener("click",()=> {
+  window.location.href="products.html";
+})
+</script>
+<script src="script.js"></script>
+</body>
+</html>
